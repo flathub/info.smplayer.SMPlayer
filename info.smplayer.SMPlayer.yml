@@ -195,6 +195,21 @@ modules:
                 url: https://github.com/fribidi/fribidi/releases/download/v1.0.5/fribidi-1.0.5.tar.bz2
                 sha256: 6a64f2a687f5c4f203a46fa659f43dd43d1f8b845df8d723107e8a7e6158e4ce
 
+          - name: libbluray
+            buildsystem: meson
+            config-opts:
+              - -Dbdj_jar=disabled
+              - -Denable_docs=false
+              - -Denable_tools=false
+            sources:
+              - type: git
+                url: https://code.videolan.org/videolan/libbluray.git
+                tag: 1.5.1
+                commit: a24f4fad4d62893de647abc8671397747b2359dd
+                x-checker-data:
+                  type: git
+                  tag-pattern: ^([\d.]+)$
+
 
       - name: mplayer
         disabled: true
