@@ -1,6 +1,6 @@
 app-id: info.smplayer.SMPlayer
 runtime: org.kde.Platform
-runtime-version: '5.15-24.08'
+runtime-version: '5.15-25.08'
 sdk: org.kde.Sdk
 rename-desktop-file: smplayer.desktop
 rename-appdata-file: smplayer.appdata.xml
@@ -129,8 +129,8 @@ modules:
               - -Ddemos=False
             sources:
               - type: archive
-                url: https://code.videolan.org/videolan/libplacebo/-/archive/v7.349.0/libplacebo-v7.349.0.tar.gz
-                sha256: 79120e685a1836344b51b13b6a5661622486a84e4d4a35f6c8d01679a20fbc86
+                url: https://code.videolan.org/videolan/libplacebo/-/archive/v7.360.1/libplacebo-v7.360.1.tar.gz
+                sha256: 14c0a99f4b01557ec9826ce6b1d52f6de21be274ba03fd5aab7307f18766dc39
               - type: archive
                 url: https://github.com/pallets/jinja/archive/refs/tags/3.1.6.tar.gz
                 sha256: 2074b22a72caa65474902234b320d73463d6d4c223ee49f4b433495758356337
@@ -173,6 +173,7 @@ modules:
             config-opts:
               - '-DCMAKE_BUILD_TYPE=Release'
               - '-DBUILD_STATIC=0'
+              - '-DCMAKE_POLICY_VERSION_MINIMUM=3.5'
             cleanup:
               - /bin
               - /include
